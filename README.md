@@ -1,0 +1,6 @@
+# ElasticKibanaDemo
+
+
+
+## docker-compose up
+
